@@ -3,6 +3,7 @@ import { ref, watch } from 'vue'
 import { RouterView, useRoute } from 'vue-router'
 import AppSidebar from './components/layouts/AppSidebar.vue'
 import AppTopBar from './components/layouts/AppTopBar.vue'
+import AppFooter from './components/layouts/AppFooter.vue'
 
 const menuOpen = ref(false)
 const route = useRoute()
@@ -30,11 +31,7 @@ watch(
       <main class="flex flex-col flex-1 w-full p-5 lg:p-7 xl:px-10 xl:pt-10 xl:pb-0">
         <RouterView />
       </main>
-      <footer
-        class="relative mt-10 flex justify-center bg-sidebar p-6 text-muted-foreground before:absolute before:inset-x-3 before:top-0 before:h-px before:bg-border"
-      >
-        This is the footer
-      </footer>
+      <AppFooter />
     </div>
   </div>
 </template>
